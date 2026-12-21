@@ -1,0 +1,10 @@
+name: ara3498
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Harvest & Storage Soil Mixer — mixes soil for harvest crates by volume: compost, drainage material, base soil and cost (ARA 3498, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3498:
+    main: src/main.cr
